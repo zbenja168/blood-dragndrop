@@ -21,11 +21,6 @@ window.AT_SITE = {
    "label": "Classic Games",
    "url": "https://zbenja168.github.io/blood_and_lymph/",
    "current": false
-  },
-  {
-   "label": "Picture QBank",
-   "url": "https://zbenja168.github.io/blood-picqbank/",
-   "current": false
   }
  ],
  "home": "blood_index.html"
