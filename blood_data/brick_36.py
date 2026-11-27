@@ -37,6 +37,7 @@ BRICK = {
         },
         {
             "slug": "wbancrofti_lifecycle",
+            "images": {"Microfilariae": "pic_img/blpic-051.jpg"},
             "title": "Wuchereria bancrofti Life Cycle Stages",
             "subtitle": "Match each parasite stage to its location, form, and key detail",
             "categories": ["Location", "Form", "Key Detail"],

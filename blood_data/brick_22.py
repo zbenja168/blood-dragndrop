@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "clinical_manifestations",
+            "images": {"Deep vein thrombosis": "pic_img/repic-472.jpg", "Pulmonary embolism": "pic_img/repic-361.jpg", "Livedo reticularis": "pic_img/repic-437.jpg"},
             "title": "Clinical Manifestations of APS",
             "subtitle": "Match each manifestation to its affected site and underlying mechanism",
             "categories": ["Manifestation", "Affected Site", "Mechanism"],

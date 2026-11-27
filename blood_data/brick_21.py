@@ -42,6 +42,7 @@ BRICK = {
         },
         {
             "slug": "dic_labs",
+            "images": {"Schistocytes": "pic_img/repic-294.jpg"},
             "title": "DIC Laboratory Workup",
             "subtitle": "Match each lab marker to how it changes in DIC and why",
             "categories": ["Change in DIC", "Underlying Reason", "Clinical Utility"],

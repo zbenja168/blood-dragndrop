@@ -42,6 +42,7 @@ BRICK = {
         },
         {
             "slug": "morphology_and_lab_findings",
+            "images": {"Ringed sideroblasts": "pic_img/bopic-014.jpg"},
             "title": "Morphology and Laboratory Findings",
             "subtitle": "Match each finding to where it is seen and what it means",
             "categories": ["Finding", "Where Seen", "Significance"],

@@ -42,6 +42,7 @@ BRICK = {
         },
         {
             "slug": "lymphoid_neoplasms",
+            "images": {"Burkitt lymphoma": "pic_img/blpic-011.jpg"},
             "title": "Types of Lymphoid Neoplasms",
             "subtitle": "Match each lymphoid neoplasm to its cell of origin, maturity, and a key feature",
             "categories": ["Cell of Origin", "Precursor or Mature", "Key Feature"],

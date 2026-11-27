@@ -60,6 +60,7 @@ BRICK = {
         },
         {
             "slug": "signature_pathology_findings",
+            "images": {"Smudge cells": "pic_img/blpic-056.jpg"},
             "title": "Signature Pathology Findings",
             "subtitle": "Match each hallmark morphologic finding to where it is seen and its significance",
             "categories": ["Signature Finding", "Where It Is Seen", "Significance"],

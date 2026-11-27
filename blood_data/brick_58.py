@@ -70,6 +70,7 @@ BRICK = {
         },
         {
             "slug": "treatment_regimens",
+            "images": {"Babesiosis": "pic_img/blpic-069.jpg"},
             "title": "Treating Malaria, Babesiosis, and Brucellosis",
             "subtitle": "Match each infection to its first-line regimen, backup option, and a key clinical feature",
             "categories": ["First-Line Regimen", "Alternative / Backup", "Key Feature"],

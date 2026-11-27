@@ -70,6 +70,7 @@ BRICK = {
         },
         {
             "slug": "diagnostic_findings",
+            "images": {"Howell-Jolly Bodies": "pic_img/blpic-031.jpg"},
             "title": "Diagnostic Findings in Splenic Disease",
             "subtitle": "Match each clinical or lab finding to the condition it suggests and the reason behind it",
             "categories": ["What It Is", "Condition It Suggests", "Underlying Reason"],

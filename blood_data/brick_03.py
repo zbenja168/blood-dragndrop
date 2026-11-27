@@ -70,6 +70,7 @@ BRICK = {
         },
         {
             "slug": "rbc_inclusions",
+            "images": {"Howell-Jolly body": "pic_img/blpic-031.jpg", "Plasmodium organisms": "pic_img/blpic-067.jpg"},
             "title": "RBC Inclusions",
             "subtitle": "Match each red cell inclusion to what it is made of, how it looks, and the condition it points to",
             "categories": ["What It Is", "Appearance on Smear", "Associated Condition"],

@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "clinical_syndromes",
+            "images": {"Bubonic plague (Y. pestis)": "pic_img/blpic-098.jpg", "Bacillary angiomatosis (B. henselae)": "pic_img/blpic-103.jpg"},
             "title": "Zoonotic Clinical Syndromes",
             "subtitle": "Match each disease presentation to its transmission, hallmark finding, and typical host",
             "categories": ["Transmission / Source", "Hallmark Finding", "Typical Host / Note"],
@@ -70,6 +71,7 @@ BRICK = {
         },
         {
             "slug": "treatment_approach",
+            "images": {"Bacillary angiomatosis": "pic_img/blpic-103.jpg"},
             "title": "Treating the Zoonotic Pathogens",
             "subtitle": "Match each clinical setting to its first-line drug, route, and reason",
             "categories": ["First-line Drug", "Route", "When Used"],

@@ -93,6 +93,7 @@ BRICK = {
         },
         {
             "slug": "presentations_complications",
+            "images": {"Deep Vein Thrombosis": "pic_img/repic-472.jpg", "Pulmonary Embolism": "pic_img/repic-361.jpg"},
             "title": "Presentations and Complications",
             "subtitle": "Match each thrombotic manifestation to its site, key feature, and clinical note",
             "categories": ["Site", "Key Feature", "Clinical Note"],

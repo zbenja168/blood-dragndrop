@@ -42,6 +42,7 @@ BRICK = {
         },
         {
             "slug": "rbc_shapes",
+            "images": {"Schistocyte": "pic_img/repic-294.jpg"},
             "title": "Abnormal RBC Shapes on the Smear",
             "subtitle": "Match each abnormal red cell to its alternate name, distinguishing feature, and classic disease association",
             "categories": ["Alternate Name", "Distinguishing Feature", "Associated Disease"],
@@ -80,6 +81,7 @@ BRICK = {
         },
         {
             "slug": "rbc_inclusions",
+            "images": {"Howell-Jolly body": "pic_img/blpic-031.jpg", "Plasmodium organisms": "pic_img/blpic-067.jpg"},
             "title": "Red Cell Inclusions",
             "subtitle": "Match each RBC inclusion to its composition and the condition in which it appears",
             "categories": ["Composition", "Special Stain / Clue", "Associated Condition"],

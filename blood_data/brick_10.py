@@ -37,6 +37,7 @@ BRICK = {
         },
         {
             "slug": "etiology",
+            "images": {"Fanconi anemia": "pic_img/blpic-075.jpg"},
             "title": "Causes of Aplastic Anemia",
             "subtitle": "Match each cause to its category and mechanism of hematopoietic stem cell injury",
             "categories": ["Etiologic category", "Mechanism of HSC loss", "Distinguishing feature"],
@@ -75,6 +76,7 @@ BRICK = {
         },
         {
             "slug": "marrow_failure_ddx",
+            "images": {"Fanconi anemia": "pic_img/blpic-075.jpg"},
             "title": "Distinguishing Bone Marrow Failure Syndromes",
             "subtitle": "Match each syndrome to the cell lines affected, a key finding, and a classic association",
             "categories": ["Cell lines affected", "Key finding", "Classic association"],

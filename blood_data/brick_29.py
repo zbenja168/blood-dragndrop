@@ -75,6 +75,7 @@ BRICK = {
         },
         {
             "slug": "smear_and_labs",
+            "images": {"Schistocytes": "pic_img/repic-294.jpg"},
             "title": "Peripheral Smear and Laboratory Findings",
             "subtitle": "Match each finding to why it occurs and its diagnostic significance",
             "categories": ["Finding", "Why It Occurs", "Diagnostic Significance"],

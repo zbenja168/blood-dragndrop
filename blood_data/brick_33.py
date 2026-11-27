@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "normal_wbc_differential",
+            "images": {"Neutrophils": "pic_img/impic-099.jpg"},
             "title": "Normal Adult WBC Differential",
             "subtitle": "Match each white blood cell to its normal percentage, absolute count, and threshold for benign elevation",
             "categories": ["Normal Percentage", "Normal Absolute Count", "Elevation Threshold"],

@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "plasmodium_life_cycle_stages",
+            "images": {"Gametocyte": "pic_img/blpic-067.jpg"},
             "title": "Plasmodium Life Cycle Stages",
             "subtitle": "Match each parasite form to where it is found, its role in the cycle, and a key detail",
             "categories": ["Where Found", "Role in the Cycle", "Key Detail"],

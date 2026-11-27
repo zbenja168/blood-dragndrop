@@ -32,6 +32,7 @@ BRICK = {
         },
         {
             "slug": "rbc_morphology",
+            "images": {"Heinz bodies": "pic_img/bopic-019.jpg"},
             "title": "Red Cell Morphology in Enzyme Deficiencies",
             "subtitle": "Match each finding to what it is, how it forms, and its detection or association",
             "categories": ["What It Is", "How It Forms", "Detection / Association"],

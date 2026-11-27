@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "mf_cellular_hallmarks",
+            "images": {"Pautrier microabscesses": "pic_img/blpic-013.jpg", "Sezary cells": "pic_img/msk-52-029.jpg"},
             "title": "Cellular and Histologic Hallmarks of Mycosis Fungoides",
             "subtitle": "Match each histopathologic term to its description, the cell type involved, and its significance",
             "categories": ["Description", "Cell Type Involved", "Significance"],
@@ -32,6 +33,7 @@ BRICK = {
         },
         {
             "slug": "tcell_lymphoma_subtypes",
+            "images": {"Mycosis fungoides": "pic_img/msk-52-027.jpg", "Adult T-cell leukemia/lymphoma": "pic_img/papic-019.jpg"},
             "title": "Comparing the T-Cell Lymphomas",
             "subtitle": "Match each mature T-cell lymphoma to its cell of origin or association, signature feature, and epidemiology",
             "categories": ["Cell of Origin or Association", "Signature Feature", "Epidemiology or Frequency"],
@@ -60,6 +62,7 @@ BRICK = {
         },
         {
             "slug": "mf_skin_stages",
+            "images": {"Patch stage": "pic_img/msk-52-027.jpg", "Tumor stage": "pic_img/msk-52-028.jpg"},
             "title": "Skin Findings Across the Stages of Mycosis Fungoides",
             "subtitle": "Match each stage to its skin appearance, typical distribution, and a clinical note",
             "categories": ["Skin Appearance", "Typical Distribution", "Clinical Note"],

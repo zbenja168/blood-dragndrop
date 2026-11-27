@@ -80,6 +80,7 @@ BRICK = {
         },
         {
             "slug": "rbc_inclusions_and_smear_findings",
+            "images": {"Howell-Jolly Bodies (Brick 54)": "pic_img/blpic-031.jpg", "Schistocytes (Brick 29)": "pic_img/repic-294.jpg"},
             "title": "RBC Inclusions and Smear Findings",
             "subtitle": "Match each smear finding to its appearance, composition or cause, and the condition it signals.",
             "categories": ["Smear Appearance", "Composition or Cause", "Associated Condition"],

@@ -113,6 +113,7 @@ BRICK = {
         },
         {
             "slug": "hs_differential",
+            "images": {"Hereditary elliptocytosis": "pic_img/blpic-029.jpg"},
             "title": "Hemolytic Anemias and Their Mimics",
             "subtitle": "Match each condition to its underlying defect and its distinguishing feature",
             "categories": ["Condition", "Underlying Defect or Cause", "Distinguishing Feature"],

@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "identify_the_arbovirus",
+            "images": {"Zika virus": "pic_img/blpic-133.jpg"},
             "title": "Identify the Arbovirus",
             "subtitle": "Match each hemorrhagic-fever arbovirus to its viral family, primary vector, and hallmark clinical clue",
             "categories": ["Viral Family", "Primary Vector", "Hallmark Clinical Clue"],
@@ -42,6 +43,7 @@ BRICK = {
         },
         {
             "slug": "clinical_hallmarks",
+            "images": {"Zika": "pic_img/blpic-133.jpg"},
             "title": "Clinical Hallmarks and Vaccines",
             "subtitle": "Match each flavivirus/togavirus to its signature presentation, severe complication, and vaccine status",
             "categories": ["Signature Presentation", "Severe Complication", "Vaccine Status"],
@@ -70,6 +72,7 @@ BRICK = {
         },
         {
             "slug": "distinguishing_features",
+            "images": {"Zika": "pic_img/blpic-133.jpg"},
             "title": "Telling the Look-Alikes Apart",
             "subtitle": "Match each virus to its most prominent feature, hemorrhage risk, and unique association",
             "categories": ["Most Prominent Feature", "Hemorrhage Risk", "Unique Association"],
@@ -98,6 +101,7 @@ BRICK = {
         },
         {
             "slug": "epidemiology_and_prevention",
+            "images": {"Zika": "pic_img/blpic-133.jpg"},
             "title": "Epidemiology and Prevention",
             "subtitle": "Match each arbovirus to its endemic region, transmission note, and prevention approach",
             "categories": ["Endemic Region", "Transmission Note", "Prevention Approach"],
